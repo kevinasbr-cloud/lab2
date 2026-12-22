@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Word Counter</string>
+    <string name="input_hint">Enter text to analyze</string>
+    <string name="button_count">Count</string>
+    <string name="button_generate_test">Generate Test</string>
+    <string name="error_empty_input">Please enter some text before counting.</string>
+    <string name="results_placeholder">Sentences: 0\nWords: 0\nPunctuation marks: 0\nNumbers: 0</string>
+    <string name="results_format">Sentences: %1$d\nWords: %2$d\nPunctuation marks: %3$d\nNumbers: %4$d</string>
+    <string name="history_header">Calculation History (Sentences, Words, Punctuation, Numbers)</string>
+    <string name="history_empty">No calculations yet.</string>
+    <string name="history_entry_format">\"%1$s\" =&gt; %2$d, %3$d, %4$d, %5$d</string>
+
+    <string-array name="sample_sentences">
+        <item>Good morning</item>
+        <item>Hello, world! Today is 2026, and Pi is roughly 3.14.</item>
+        <item>Wait... did you buy 2 apples, 5 oranges, and 12 bananas?</item>
+        <item>MADT Lab 2 counts sentences, words, punctuation marks, and numbers!</item>
+    </string-array>
+</resources>
